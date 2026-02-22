@@ -97,7 +97,10 @@
     "preview": "vite preview",
     "prettier-all": "prettier --write \"src/**/*.js\"",
     "cy:run": "cypress run",
-    "cy:open": "cypress open"
+    "cy:open": "cypress open",
+    "pw:test": "playwright test",
+    "pw:test:ui": "playwright test --ui",
+    "pw:report": "playwright show-report"
   },
   "husky": {
     "hooks": {
@@ -125,6 +128,7 @@
     "@eslint/eslintrc": "^3.3.1",
     "@eslint/js": "^9.28.0",
     "@fortawesome/fontawesome-free": "^5.1.0",
+    "@playwright/test": "^1.58.2",
     "@types/jest": "^30.0.0",
     "@types/react": "^18.0.0",
     "@types/react-dom": "^18.0.0",
